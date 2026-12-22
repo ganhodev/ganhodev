@@ -14,10 +14,6 @@ Full-Stack developer · Software Engineering student
 
 <img src="https://skillicons.dev/icons?i=js,ts,vue,react,html,css" />
 
-**Data** — SQLite
-
-<img src="https://skillicons.dev/icons?i=sqlite"/>
-
 **Tools** — Git · GitHub · GitLab
 
 <img src="https://skillicons.dev/icons?i=git,github,gitlab" />
